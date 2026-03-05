@@ -1,0 +1,17 @@
+# Mediu virtual Python
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuție / build
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
