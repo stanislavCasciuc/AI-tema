@@ -1,15 +1,15 @@
-"""
-Script principal pentru calculul distanței Manhattan.
+"""Script principal – calculul distanței Manhattan."""
 
-Citește doi vectori din fișierul 'input.txt', calculează distanța
-Manhattan atât manual cât și cu scipy, și afișează rezultatele.
-"""
-
-from manhattan_distance.calcul import citeste_vectori, manhattan_manual, manhattan_scipy
+from utils.io import citeste_vectori
+from src.utils.manhattan import manhattan_manual, manhattan_scipy
 
 
 def main():
-    """Funcția principală care orchestrează citirea și calculul."""
+    """Funcția principală care orchestrează citirea și calculul.
+
+    Citește vectorii din fișierul de intrare, calculează distanța
+    Manhattan în ambele moduri și compară rezultatele.
+    """
     fisier_intrare = "input.txt"
 
     print(f"Citire vectori din '{fisier_intrare}'...")
